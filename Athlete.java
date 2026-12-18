@@ -5,7 +5,7 @@ import java.io.PrintWriter;
 import java.util.Scanner;
 
 /**
- * Represents an Olympic athlete extending Person with an event name and file
+ * Class represents an athlete in the olympics extending Person with an event name and file
  * input and output helpers.
  *
  * @author Enzo Kublinski Kopp
@@ -43,7 +43,7 @@ public class Athlete extends Person
     }
 
     /**
-     * Prompts for valid input and output file paths and stores them.
+     * Prompts the user for a valid input and output file paths and stores them.
      */
     public void setFileNames() 
     {
@@ -108,7 +108,7 @@ public class Athlete extends Person
     }
 
     /**
-     * Sets the athlete's event name.
+     * Sets the athlete event name.
      *
      * @param newEventName The new event name to assign.
      */
